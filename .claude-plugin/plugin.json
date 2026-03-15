@@ -1,0 +1,79 @@
+{
+  "name": "crai-session",
+  "version": "1.0.0",
+  "displayName": "CRAI+IT 세션 기획 및 코드 준비",
+  "description": "AI창업학회 CRAI+IT의 실습 세션을 기획하고, 오류 없는 코드를 준비하며, 발표 스크립트까지 생성하는 end-to-end 세션 준비 스킬",
+  "author": "CRAI+IT",
+  "triggers": [
+    "세션 기획",
+    "세션 준비",
+    "실습 코드",
+    "발표 스크립트",
+    "코드 준비",
+    "session planning",
+    "code prep",
+    "CRAI",
+    "학회 세션",
+    "실습 세션",
+    "API 실습",
+    "세션 자료",
+    "예습 자료",
+    "세션 스크립트"
+  ],
+  "skills": [
+    "skills/session-planning.md",
+    "skills/code-prep.md",
+    "skills/script-generation.md",
+    "skills/material-review.md",
+    "skills/input-handler.md"
+  ],
+  "commands": [
+    {
+      "name": "full-prep",
+      "description": "세션 전체 준비 (목표→코드→스크립트→자료보강 일괄 실행)",
+      "file": "commands/full-prep.md"
+    },
+    {
+      "name": "plan",
+      "description": "세션 목표와 흐름 정리",
+      "file": "commands/plan-session.md"
+    },
+    {
+      "name": "code",
+      "description": "실습 코드 생성 및 검증",
+      "file": "commands/generate-code.md"
+    },
+    {
+      "name": "script",
+      "description": "발표 스크립트 생성 (짧은/상세 버전)",
+      "file": "commands/create-script.md"
+    },
+    {
+      "name": "review",
+      "description": "기존 자료 검토 및 보강 제안",
+      "file": "commands/review-materials.md"
+    },
+    {
+      "name": "preview",
+      "description": "학회원용 예습자료 생성",
+      "file": "commands/create-preview.md"
+    }
+  ],
+  "inputTypes": [
+    "PDF (세션 기획안, 슬라이드)",
+    "마크다운 (기획 문서)",
+    "GitHub 레포 URL",
+    "텍스트 (실습 아이디어)",
+    "기존 예습자료"
+  ],
+  "outputTypes": [
+    "실습 코드 파일 (Python, JS 등)",
+    "README.md",
+    "requirements.txt",
+    ".env.example",
+    "발표 스크립트 (짧은/상세)",
+    "세션 흐름표",
+    "예습자료",
+    "자료 보강 제안서"
+  ]
+}
